@@ -1,0 +1,23 @@
+{
+  "name": "frontline-wwii",
+  "version": "1.0.0",
+  "description": "WWII Squad Combat",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --mac --arm64"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.frontline.wwii",
+    "productName": "Frontline",
+    "files": ["index.html", "main.js"],
+    "mac": {
+      "category": "public.app-category.games",
+      "target": [{ "target": "dmg", "arch": ["arm64"] }]
+    }
+  }
+}
